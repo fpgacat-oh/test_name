@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Mon Nov 16 12:14:21 2026
+# Process ID: 8732
+# Current directory: D:/code/class_1/prj
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent1752 D:\code\class_1\prj\class_top.xpr
+# Log file: D:/code/class_1/prj/vivado.log
+# Journal file: D:/code/class_1/prj\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/code/class_1/prj/class_top.xpr
+update_compile_order -fileset sources_1

@@ -1,0 +1,2 @@
+ila_spi.v,verilog,xil_defaultlib,../../../../class_top.srcs/sources_1/ip/ila_spi/sim/ila_spi.v,incdir="../../../../class_top.srcs/sources_1/ip/ila_spi/hdl/verilog"
+glbl.v,Verilog,xil_defaultlib,glbl.v

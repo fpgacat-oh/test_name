@@ -1,0 +1,22 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Wed Nov 18 12:31:29 2026
+# Process ID: 7672
+# Current directory: D:/code/class_1/prj
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent22356 D:\code\class_1\prj\class_top.xpr
+# Log file: D:/code/class_1/prj/vivado.log
+# Journal file: D:/code/class_1/prj\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/code/class_1/prj/class_top.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/vivado2020/Vivado/2020.1/data/ip'.
+open_project: Time (s): cpu = 00:00:16 ; elapsed = 00:00:09 . Memory (MB): peak = 1082.957 ; gain = 0.000
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Nov 18 12:55:58 2026...

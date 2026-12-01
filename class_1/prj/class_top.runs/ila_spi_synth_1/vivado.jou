@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Wed Oct 21 10:28:14 2026
+# Process ID: 13092
+# Current directory: D:/code/class_1/prj/class_top.runs/ila_spi_synth_1
+# Command line: vivado.exe -log ila_spi.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ila_spi.tcl
+# Log file: D:/code/class_1/prj/class_top.runs/ila_spi_synth_1/ila_spi.vds
+# Journal file: D:/code/class_1/prj/class_top.runs/ila_spi_synth_1\vivado.jou
+#-----------------------------------------------------------
+source ila_spi.tcl -notrace
